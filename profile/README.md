@@ -25,7 +25,8 @@ npx ownctx install
 | Repository | Description |
 | --- | --- |
 | [`ownctx/cli`](https://github.com/ownctx/cli) | Zero-dependency CLI (`npx ownctx`) to install, validate, render, and upgrade agent context templates across AI coding tools. |
-| [`ownctx/catalog`](https://github.com/ownctx/catalog) | Official and community template catalog hosting official templates directly in Git and indexing community submissions. |
+| [`ownctx/templates`](https://github.com/ownctx/templates) | Official `ownctx` context templates (`spec-driven`, `template-author`), organized by format under `<format>/<id>/`. |
+| [`ownctx/catalog`](https://github.com/ownctx/catalog) | Pure JSON template catalog indexing official (`ownctx/templates`) and community submissions. |
 
 ## Links
 
